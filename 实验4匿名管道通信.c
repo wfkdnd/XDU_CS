@@ -26,7 +26,6 @@ int main(){
             char sw[]="这是父进程发送的信息\n";
             write(fd[1],sw,sizeof(sw));
             printf("父进程成功写入信息\n");
-            fflush(stdout);
             close(fd[1]);
             wait(NULL);     //等待子进程结束
             exit(0);
